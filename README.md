@@ -13,3 +13,10 @@ Open it: https://baradiaholidays-rgb.github.io/baradia-preview/
 - Fits screens from 320 to 2560 pixels, in light and dark.
 
 The refund terms, checklists and transit rules are drafts until Baradia approves them.
+
+## Revision 3, 1 January 2027
+
+- Each page has its own title.
+- Admin can reset a partner's password.
+- Partner prices split GST by state.
+- A coupon can no longer be used twice.
